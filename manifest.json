@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.id8872.emwave",
+  "name": "emWave HRV",
+  "version": "1.0.0",
+  "author": "id8872",
+  "description": "HRV coherence bar widget & optional Hyprland border/glow feedback for owners of the HeartMath emWave USB Pulse Sensor (0e30:0002)",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "emWave HRV",
+    "description": "Live HeartMath emWave USB sensor BPM, coherence zone, and optional Hyprland border/glow feedback",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

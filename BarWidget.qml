@@ -7,7 +7,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "jasone.emwave"
+  moduleName: "io.github.id8872.emwave"
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
 
@@ -16,8 +16,8 @@ BarWidget {
   property bool monitoring: false
   property bool sensorConnected: false
   property bool demoMode: false
-  property bool borderEnabled: true
-  property bool glowEnabled: true
+  property bool borderEnabled: false
+  property bool glowEnabled: false
   property int glowRange: 24
   property bool ledSync: true
   property int challengeLevel: 2
