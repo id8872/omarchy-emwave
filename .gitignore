@@ -1,0 +1,5 @@
+emwave-rs/target/
+plugin/bin/
+*.swp
+*.swo
+.DS_Store

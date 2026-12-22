@@ -1,0 +1,8 @@
+[package]
+name = "emwave-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Live CLI biofeedback monitor for HeartMath emWave USB Pulse Sensor"
+
+[dependencies]
+emwave-core = { path = "../emwave-core" }

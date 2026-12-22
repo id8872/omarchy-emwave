@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+    "emwave-core",
+    "emwave-cli",
+    "emwave-gui",
+]

@@ -1,0 +1,7 @@
+[package]
+name = "emwave-core"
+version = "0.1.0"
+edition = "2021"
+description = "Clean-room Rust implementation of HeartMath emWave USB HID sensor, PPG-to-IBI detector, and HRV coherence engine"
+
+[dependencies]

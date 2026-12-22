@@ -1,0 +1,10 @@
+[package]
+name = "emwave-gui"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust desktop GUI for HeartMath emWave USB Pulse Sensor"
+
+[dependencies]
+eframe = "0.29"
+egui_plot = "0.29"
+emwave-core = { path = "../emwave-core" }
