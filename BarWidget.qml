@@ -216,8 +216,8 @@ BarWidget {
     id: button
     anchors.fill: parent
     bar: root.bar
-    active: root.monitoring
-    activeColor: root.zoneColor(root.coherenceZone)
+    active: root.monitoring && (root.coherenceZone === "red" || root.coherenceZone === "green")
+    activeColor: root.coherenceZone === "green" ? "#3cd26e" : "#eb5555"
     text: {
       var icon = "\u{F02D5}"
       if (!root.monitoring) return icon
